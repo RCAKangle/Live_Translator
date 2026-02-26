@@ -1,0 +1,53 @@
+{
+  "version_label": "stage10-step1-part5",
+  "generated_at_utc": "2026-02-25T15:32:26Z",
+  "manifest_status": "pass",
+  "total_evidence_count": 7,
+  "missing_evidence_count": 0,
+  "readiness_step1_status": "pass",
+  "blocking_reasons": [],
+  "entries": [
+    {
+      "source": "checklist",
+      "key": "__summary_file__",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\checklist.summary.json",
+      "exists": true
+    },
+    {
+      "source": "checklist",
+      "key": "markdown_path",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\dummy.md",
+      "exists": true
+    },
+    {
+      "source": "coverage",
+      "key": "__summary_file__",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\coverage.summary.json",
+      "exists": true
+    },
+    {
+      "source": "gate",
+      "key": "__summary_file__",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\gate.summary.json",
+      "exists": true
+    },
+    {
+      "source": "gate",
+      "key": "coverage_summary_path",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\coverage.summary.json",
+      "exists": true
+    },
+    {
+      "source": "readiness",
+      "key": "__summary_file__",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\readiness.summary.json",
+      "exists": true
+    },
+    {
+      "source": "readiness",
+      "key": "gate_summary_path",
+      "path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_step1_manifest_8ee74f4d6ccd4c99b071e88e1983bb87\\gate.summary.json",
+      "exists": true
+    }
+  ]
+}

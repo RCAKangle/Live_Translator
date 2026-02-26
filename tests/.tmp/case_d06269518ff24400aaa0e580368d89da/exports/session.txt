@@ -1,0 +1,2 @@
+[1000-1500] hello world
+-> [ollama:qwen2.5:7b] hello world

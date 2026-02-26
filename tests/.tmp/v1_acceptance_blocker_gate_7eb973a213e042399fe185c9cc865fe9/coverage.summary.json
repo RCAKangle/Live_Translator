@@ -1,0 +1,12 @@
+{
+  "total_item_count": 9,
+  "ready_item_count": 8,
+  "missing_evidence_count": 1,
+  "rows": [
+    {
+      "item_id": "core_2",
+      "item": "Original and translated texts are updated in real time.",
+      "status": "missing_evidence"
+    }
+  ]
+}

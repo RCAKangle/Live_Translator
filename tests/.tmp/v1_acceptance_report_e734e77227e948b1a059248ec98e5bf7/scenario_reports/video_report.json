@@ -1,0 +1,11 @@
+{
+  "scenario": "video",
+  "sample_count": 5,
+  "metrics": {
+    "exact_match_rate": 0.2,
+    "avg_char_f1": 0.9386,
+    "avg_length_ratio": 0.95,
+    "below_threshold_rate": 0.0,
+    "quality_threshold": 0.75
+  }
+}

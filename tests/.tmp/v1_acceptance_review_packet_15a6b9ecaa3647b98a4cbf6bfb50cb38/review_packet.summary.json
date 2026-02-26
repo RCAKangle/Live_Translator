@@ -1,0 +1,14 @@
+{
+  "version_label": "stage10-step3-part2",
+  "generated_at_utc": "2026-02-25T16:46:22Z",
+  "acceptance_report_markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_review_packet_15a6b9ecaa3647b98a4cbf6bfb50cb38\\acceptance.md",
+  "acceptance_report_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_review_packet_15a6b9ecaa3647b98a4cbf6bfb50cb38\\acceptance.summary.json",
+  "review_status": "pass",
+  "signoff_recommended": true,
+  "acceptance_status": "pass",
+  "acceptance_blocker_count": 0,
+  "scenario_metric_count": 3,
+  "missing_section_count": 0,
+  "missing_sections": [],
+  "failed_checks": []
+}

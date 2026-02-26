@@ -1,0 +1,62 @@
+{
+  "version_label": "stage10-step5-part4",
+  "generated_at_utc": "2026-02-25T16:56:18Z",
+  "milestone_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_delivery_sequence_b66303ca887842e79176bc3a10fa3c3a\\milestone.summary.json",
+  "risk_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_delivery_sequence_b66303ca887842e79176bc3a10fa3c3a\\risk.summary.json",
+  "sequence_status": "ready",
+  "plan_status": "ready",
+  "register_status": "ready",
+  "phase_count": 3,
+  "non_empty_phase_count": 3,
+  "high_risk_count": 2,
+  "blocker_count": 0,
+  "blockers": [],
+  "phases": [
+    {
+      "phase_id": "PHASE_1",
+      "title": "Audio Source Routing Foundation",
+      "milestone_id": "M1",
+      "item_count": 1,
+      "item_ids": [
+        "A"
+      ],
+      "depends_on": [],
+      "phase_gate": {
+        "requires_previous_phases_passed": false,
+        "requires_high_risk_review": true
+      }
+    },
+    {
+      "phase_id": "PHASE_2",
+      "title": "Export Format Expansion",
+      "milestone_id": "M2",
+      "item_count": 1,
+      "item_ids": [
+        "B"
+      ],
+      "depends_on": [
+        "PHASE_1"
+      ],
+      "phase_gate": {
+        "requires_previous_phases_passed": true,
+        "requires_high_risk_review": true
+      }
+    },
+    {
+      "phase_id": "PHASE_3",
+      "title": "Local ASR Enhancement",
+      "milestone_id": "M3",
+      "item_count": 1,
+      "item_ids": [
+        "C"
+      ],
+      "depends_on": [
+        "PHASE_1"
+      ],
+      "phase_gate": {
+        "requires_previous_phases_passed": true,
+        "requires_high_risk_review": true
+      }
+    }
+  ]
+}

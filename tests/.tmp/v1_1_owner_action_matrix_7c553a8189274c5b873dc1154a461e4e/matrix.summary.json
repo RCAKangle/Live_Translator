@@ -1,0 +1,68 @@
+{
+  "version_label": "stage10-step5-part7",
+  "generated_at_utc": "2026-02-25T17:06:01Z",
+  "execution_brief_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_owner_action_matrix_7c553a8189274c5b873dc1154a461e4e\\brief.summary.json",
+  "risk_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_owner_action_matrix_7c553a8189274c5b873dc1154a461e4e\\risk.summary.json",
+  "matrix_status": "ready",
+  "start_decision": "go",
+  "register_status": "ready",
+  "total_action_count": 5,
+  "ready_action_count": 5,
+  "blocked_action_count": 0,
+  "owner_count": 4,
+  "owners": [
+    "asr_local",
+    "audio",
+    "export",
+    "qa"
+  ],
+  "blocker_count": 0,
+  "blockers": [],
+  "actions": [
+    {
+      "action_id": "ACTION_TRACK_PHASE_1",
+      "category": "delivery",
+      "title": "a",
+      "owner": "audio",
+      "status": "ready",
+      "evidence": "track_status=scheduled, item_count=1",
+      "depends_on": []
+    },
+    {
+      "action_id": "ACTION_TRACK_PHASE_2",
+      "category": "delivery",
+      "title": "b",
+      "owner": "export",
+      "status": "ready",
+      "evidence": "track_status=scheduled, item_count=1",
+      "depends_on": []
+    },
+    {
+      "action_id": "ACTION_TRACK_PHASE_3",
+      "category": "delivery",
+      "title": "c",
+      "owner": "asr_local",
+      "status": "ready",
+      "evidence": "track_status=scheduled, item_count=1",
+      "depends_on": []
+    },
+    {
+      "action_id": "ACTION_RISK_R1",
+      "category": "risk_mitigation",
+      "title": "r1",
+      "owner": "audio",
+      "status": "ready",
+      "evidence": "level=high, mitigation_set=True",
+      "depends_on": []
+    },
+    {
+      "action_id": "ACTION_RISK_R2",
+      "category": "risk_mitigation",
+      "title": "r2",
+      "owner": "qa",
+      "status": "ready",
+      "evidence": "level=medium, mitigation_set=True",
+      "depends_on": []
+    }
+  ]
+}

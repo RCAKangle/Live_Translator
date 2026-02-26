@@ -1,0 +1,74 @@
+{
+  "version_label": "stage10-step5-part8",
+  "generated_at_utc": "2026-02-25T17:12:58Z",
+  "manifest_status": "ready",
+  "backlog_status": "ready",
+  "plan_status": "ready",
+  "register_status": "ready",
+  "sequence_status": "ready",
+  "kickoff_status": "ready",
+  "start_decision": "go",
+  "matrix_status": "ready",
+  "required_artifact_count": 7,
+  "missing_artifact_count": 0,
+  "blocker_count": 0,
+  "blockers": [],
+  "artifacts": [
+    {
+      "artifact_id": "BACKLOG",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\backlog.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\backlog.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "MILESTONE_PLAN",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\milestone.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\milestone.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "RISK_REGISTER",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\risk.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\risk.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "DELIVERY_SEQUENCE",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\sequence.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\sequence.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "KICKOFF_CHECKLIST",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\kickoff.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\kickoff.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "EXECUTION_BRIEF",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\brief.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\brief.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    },
+    {
+      "artifact_id": "OWNER_ACTION_MATRIX",
+      "summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\matrix.summary.json",
+      "summary_exists": true,
+      "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_manifest_7633e3cb97c1416e910698c634466bb9\\matrix.md",
+      "markdown_exists": true,
+      "artifact_status": "ready"
+    }
+  ]
+}

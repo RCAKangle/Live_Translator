@@ -1,0 +1,2 @@
+{"source_text": "s1", "expected_translation": "alpha beta", "actual_translation": "alpha beta"}
+{"source_text": "s2", "expected_translation": "gamma delta", "actual_translation": "gamma"}

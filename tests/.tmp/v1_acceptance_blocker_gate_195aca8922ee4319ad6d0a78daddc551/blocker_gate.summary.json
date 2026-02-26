@@ -1,0 +1,22 @@
+{
+  "version_label": "stage10-step1-part3",
+  "generated_at_utc": "2026-02-25T14:31:52Z",
+  "checklist_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_blocker_gate_195aca8922ee4319ad6d0a78daddc551\\checklist.summary.json",
+  "coverage_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_blocker_gate_195aca8922ee4319ad6d0a78daddc551\\coverage.summary.json",
+  "gate_status": "blocked",
+  "expected_total_item_count": 9,
+  "coverage_total_item_count": 9,
+  "ready_item_count": 8,
+  "missing_evidence_count": 1,
+  "blocker_count": 1,
+  "blocker_reasons": [
+    "Coverage has 1 item(s) without complete evidence."
+  ],
+  "blocker_items": [
+    {
+      "item_id": "core_2",
+      "item": "Original and translated texts are updated in real time.",
+      "status": "missing_evidence"
+    }
+  ]
+}

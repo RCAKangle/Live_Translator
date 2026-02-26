@@ -1,0 +1,1 @@
+{"start_decision": "go", "tracks": [{"track_id": "PHASE_1", "title": "a", "milestone_id": "M1", "item_count": 1, "track_status": "scheduled"}, {"track_id": "PHASE_2", "title": "b", "milestone_id": "M2", "item_count": 1, "track_status": "scheduled"}, {"track_id": "PHASE_3", "title": "c", "milestone_id": "M3", "item_count": 1, "track_status": "scheduled"}]}

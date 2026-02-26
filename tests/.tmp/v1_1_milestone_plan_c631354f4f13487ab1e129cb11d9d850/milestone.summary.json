@@ -1,0 +1,51 @@
+{
+  "version_label": "stage10-step5-part2",
+  "generated_at_utc": "2026-02-25T16:46:13Z",
+  "backlog_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_milestone_plan_c631354f4f13487ab1e129cb11d9d850\\backlog.summary.json",
+  "plan_status": "ready",
+  "backlog_status": "ready",
+  "total_item_count": 3,
+  "planned_item_count": 3,
+  "milestone_count": 3,
+  "non_empty_milestone_count": 3,
+  "blocker_count": 0,
+  "blockers": [],
+  "milestones": [
+    {
+      "milestone_id": "M1",
+      "name": "Audio Source Routing Foundation",
+      "target_sprint": "Sprint 1",
+      "item_count": 1,
+      "item_ids": [
+        "V1_1_AUDIO_SOURCE_ROUTING"
+      ],
+      "exit_criteria": [
+        "Complete V1_1_AUDIO_SOURCE_ROUTING"
+      ]
+    },
+    {
+      "milestone_id": "M2",
+      "name": "Export Format Expansion",
+      "target_sprint": "Sprint 2",
+      "item_count": 1,
+      "item_ids": [
+        "V1_1_EXPORT_SRT_JSON"
+      ],
+      "exit_criteria": [
+        "Complete V1_1_EXPORT_SRT_JSON"
+      ]
+    },
+    {
+      "milestone_id": "M3",
+      "name": "Local ASR Enhancement",
+      "target_sprint": "Sprint 3",
+      "item_count": 1,
+      "item_ids": [
+        "V1_1_LOCAL_ASR_ENHANCEMENT"
+      ],
+      "exit_criteria": [
+        "Complete V1_1_LOCAL_ASR_ENHANCEMENT"
+      ]
+    }
+  ]
+}

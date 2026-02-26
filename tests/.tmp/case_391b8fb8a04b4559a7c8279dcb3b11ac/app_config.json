@@ -1,0 +1,39 @@
+{
+  "execution_mode": "api",
+  "languages": {
+    "source_language": "auto",
+    "target_language": "zh-CN",
+    "auto_detect_source": true
+  },
+  "audio": {
+    "source": "system_loopback",
+    "sample_rate": 16000,
+    "channels": 1
+  },
+  "asr_provider": {
+    "kind": "openai_compatible",
+    "model": "gpt-4o-mini-transcribe",
+    "base_url": "https://api.openai.com/v1",
+    "api_key": null,
+    "timeout_seconds": 30.0,
+    "retry_attempts": 2
+  },
+  "translation_provider": {
+    "kind": "openai_compatible",
+    "model": "gpt-4.1-mini",
+    "base_url": "https://api.openai.com/v1",
+    "api_key": null,
+    "timeout_seconds": 30.0,
+    "retry_attempts": 2
+  },
+  "export": {
+    "directory": "runtime/exports",
+    "include_timestamps": true,
+    "auto_save": true
+  },
+  "logging": {
+    "level": "INFO",
+    "max_bytes": 1048576,
+    "backup_count": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version_label": "stage10-step4-part2",
+  "generated_at_utc": "2026-02-25T16:24:30Z",
+  "signoff_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\signoff.summary.json",
+  "release_index_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\index.summary.json",
+  "record_status": "pass",
+  "release_ready": true,
+  "signoff_status": "pass",
+  "index_status": "pass",
+  "stable_release_path": "tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\LiveTranslator_windows_x64_v1",
+  "rollback_candidate_count": 1,
+  "required_file_check_count": 4,
+  "required_file_missing_count": 0,
+  "required_file_checks": [
+    {
+      "required_file": "LiveTranslator.exe",
+      "path": "tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\LiveTranslator_windows_x64_v1\\LiveTranslator.exe",
+      "exists": true
+    },
+    {
+      "required_file": "Start-LiveTranslator.ps1",
+      "path": "tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\LiveTranslator_windows_x64_v1\\Start-LiveTranslator.ps1",
+      "exists": true
+    },
+    {
+      "required_file": "Start-LiveTranslator.cmd",
+      "path": "tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\LiveTranslator_windows_x64_v1\\Start-LiveTranslator.cmd",
+      "exists": true
+    },
+    {
+      "required_file": "release_manifest.json",
+      "path": "tests\\.tmp\\v1_stable_release_record_51941cbe122643f49890a6c189eae79b\\LiveTranslator_windows_x64_v1\\release_manifest.json",
+      "exists": true
+    }
+  ],
+  "blocker_count": 0,
+  "blockers": []
+}

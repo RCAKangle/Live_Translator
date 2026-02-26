@@ -1,0 +1,52 @@
+{
+  "version_label": "stage10-step5-part5",
+  "generated_at_utc": "2026-02-25T16:56:18Z",
+  "sequence_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_kickoff_checklist_981a216ec037469db6eaad2c349e249a\\sequence.summary.json",
+  "risk_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_kickoff_checklist_981a216ec037469db6eaad2c349e249a\\risk.summary.json",
+  "kickoff_status": "ready",
+  "sequence_status": "ready",
+  "register_status": "ready",
+  "checklist_item_count": 5,
+  "passed_item_count": 5,
+  "failed_item_count": 0,
+  "high_risk_count": 2,
+  "blocker_count": 0,
+  "blockers": [],
+  "checklist_items": [
+    {
+      "check_id": "KICKOFF_SEQUENCE_GATE",
+      "title": "交付顺序门禁通过",
+      "owner": "pm",
+      "status": "pass",
+      "evidence": "sequence_status=ready, blocker_count=0"
+    },
+    {
+      "check_id": "KICKOFF_PHASE_COVERAGE",
+      "title": "阶段覆盖完整",
+      "owner": "pm",
+      "status": "pass",
+      "evidence": "phase_count=3, non_empty_phase_count=3"
+    },
+    {
+      "check_id": "KICKOFF_DEPENDENCY_GRAPH",
+      "title": "依赖关系可解析",
+      "owner": "tech_lead",
+      "status": "pass",
+      "evidence": "dependency graph ok"
+    },
+    {
+      "check_id": "KICKOFF_RISK_REGISTER_READY",
+      "title": "风险登记册就绪",
+      "owner": "qa",
+      "status": "pass",
+      "evidence": "register_status=ready, total_risk_count=4"
+    },
+    {
+      "check_id": "KICKOFF_RISK_ACTIONABLE",
+      "title": "风险责任与缓解措施齐备",
+      "owner": "qa",
+      "status": "pass",
+      "evidence": "high_risk_count=2, mitigation_missing_count=0, owner_missing_count=0"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version_label": "stage10-step4-part1",
+  "generated_at_utc": "2026-02-25T16:24:40Z",
+  "signoff_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_rollback_index_c4e0461df10c4661b8a0e407f7cc28e0\\signoff.summary.json",
+  "releases_root": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_rollback_index_c4e0461df10c4661b8a0e407f7cc28e0\\releases",
+  "index_status": "pass",
+  "signoff_status": "pass",
+  "release_ready": true,
+  "release_count": 2,
+  "stable_release_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_rollback_index_c4e0461df10c4661b8a0e407f7cc28e0\\releases\\LiveTranslator_windows_x64_v0_9",
+  "rollback_candidate_count": 1,
+  "rollback_candidate_paths": [
+    "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_rollback_index_c4e0461df10c4661b8a0e407f7cc28e0\\releases\\LiveTranslator_windows_x64_v1"
+  ],
+  "blocker_count": 0,
+  "blockers": []
+}

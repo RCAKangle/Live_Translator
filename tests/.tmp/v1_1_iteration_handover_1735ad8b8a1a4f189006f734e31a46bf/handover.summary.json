@@ -1,0 +1,46 @@
+{
+  "version_label": "stage10-step5-part9",
+  "generated_at_utc": "2026-02-25T17:12:58Z",
+  "manifest_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_handover_1735ad8b8a1a4f189006f734e31a46bf\\manifest.summary.json",
+  "execution_brief_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_handover_1735ad8b8a1a4f189006f734e31a46bf\\brief.summary.json",
+  "owner_matrix_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_handover_1735ad8b8a1a4f189006f734e31a46bf\\matrix.summary.json",
+  "handover_status": "ready",
+  "manifest_status": "ready",
+  "start_decision": "go",
+  "matrix_status": "ready",
+  "total_action_count": 4,
+  "ready_action_count": 4,
+  "blocked_action_count": 0,
+  "blocker_count": 0,
+  "blockers": [],
+  "actions": [
+    {
+      "action_id": "HANDOVER_PHASE_1",
+      "title": "a",
+      "owner_hint": "M1",
+      "item_count": 1,
+      "status": "ready"
+    },
+    {
+      "action_id": "HANDOVER_PHASE_2",
+      "title": "b",
+      "owner_hint": "M2",
+      "item_count": 1,
+      "status": "ready"
+    },
+    {
+      "action_id": "HANDOVER_ACTION_A",
+      "title": "ra",
+      "owner_hint": "audio",
+      "item_count": 1,
+      "status": "ready"
+    },
+    {
+      "action_id": "HANDOVER_ACTION_B",
+      "title": "rb",
+      "owner_hint": "qa",
+      "item_count": 1,
+      "status": "ready"
+    }
+  ]
+}

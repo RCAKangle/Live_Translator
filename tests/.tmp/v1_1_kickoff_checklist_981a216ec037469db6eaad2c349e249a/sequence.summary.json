@@ -1,0 +1,1 @@
+{"sequence_status": "ready", "blocker_count": 0, "phase_count": 3, "non_empty_phase_count": 3, "phases": [{"phase_id": "PHASE_1", "depends_on": []}, {"phase_id": "PHASE_2", "depends_on": ["PHASE_1"]}, {"phase_id": "PHASE_3", "depends_on": ["PHASE_1"]}]}

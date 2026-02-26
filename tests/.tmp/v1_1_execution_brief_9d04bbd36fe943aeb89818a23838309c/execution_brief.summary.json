@@ -1,0 +1,47 @@
+{
+  "version_label": "stage10-step5-part6",
+  "generated_at_utc": "2026-02-25T17:05:57Z",
+  "kickoff_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_execution_brief_9d04bbd36fe943aeb89818a23838309c\\kickoff.summary.json",
+  "sequence_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_execution_brief_9d04bbd36fe943aeb89818a23838309c\\sequence.summary.json",
+  "start_decision": "go",
+  "kickoff_status": "ready",
+  "sequence_status": "ready",
+  "track_count": 3,
+  "empty_track_count": 0,
+  "total_planned_item_count": 3,
+  "checklist_item_count": 5,
+  "passed_item_count": 5,
+  "high_risk_count": 2,
+  "blocker_count": 0,
+  "blockers": [],
+  "tracks": [
+    {
+      "track_id": "PHASE_1",
+      "title": "a",
+      "milestone_id": "M1",
+      "item_count": 1,
+      "depends_on": [],
+      "track_status": "scheduled"
+    },
+    {
+      "track_id": "PHASE_2",
+      "title": "b",
+      "milestone_id": "M2",
+      "item_count": 1,
+      "depends_on": [
+        "PHASE_1"
+      ],
+      "track_status": "scheduled"
+    },
+    {
+      "track_id": "PHASE_3",
+      "title": "c",
+      "milestone_id": "M3",
+      "item_count": 1,
+      "depends_on": [
+        "PHASE_1"
+      ],
+      "track_status": "scheduled"
+    }
+  ]
+}

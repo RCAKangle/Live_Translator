@@ -1,0 +1,9 @@
+{
+  "version": "v-stage9-step4-part2-manifest",
+  "platform": "windows-x64",
+  "entrypoint": "LiveTranslator.exe",
+  "launchers": [
+    "Start-LiveTranslator.ps1",
+    "Start-LiveTranslator.cmd"
+  ]
+}

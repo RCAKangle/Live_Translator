@@ -1,0 +1,39 @@
+{
+  "version": "v-stage9-step4-part2-manifest",
+  "release_date_utc": "2026-02-25T16:31:07Z",
+  "markdown_path": "tests\\.tmp\\release_notes_generator_9d987aff65514872aa5ae23d8ba5bddf\\ReleaseNotes_stage9_step4_part2.md",
+  "release_dir": "tests\\.tmp\\release_notes_generator_9d987aff65514872aa5ae23d8ba5bddf\\LiveTranslator_windows_x64_vstage9-step4-part2",
+  "release_manifest_found": true,
+  "package_notes_path": "tests\\.tmp\\release_notes_generator_9d987aff65514872aa5ae23d8ba5bddf\\LiveTranslator_windows_x64_vstage9-step4-part2\\RELEASE_NOTES.md",
+  "verification_report_count": 8,
+  "verification_reports": [
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part5\\stage9_step5_part5_report_20260225_132321.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part5\\stage9_step5_part5_report_20260225_131819.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part4\\stage9_step5_part4_report_20260225_131436.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part4\\stage9_step5_part4_report_20260225_130641.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part4\\stage9_step5_part4_report_20260225_130306.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part4\\stage9_step5_part4_report_20260225_125934.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part3\\stage9_step5_part3_report_20260225_124301.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step5_part2\\stage9_step5_part2_report_20260225_123427.json"
+  ],
+  "manual_script_count": 17,
+  "manual_scripts": [
+    "dev_artifacts\\manual_tests\\stage9_step1.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step2.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step3_part1.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step3_part2.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step3_part3.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step3_part4.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step3_part5.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step4_part1.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step4_part2.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step4_part3.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step4_part4.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step4_part5.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step5_part1.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step5_part2.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step5_part3.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step5_part4.ps1",
+    "dev_artifacts\\manual_tests\\stage9_step5_part5.ps1"
+  ]
+}

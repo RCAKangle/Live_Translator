@@ -1,0 +1,7 @@
+{
+  "audio": {
+    "source": "system_loopback",
+    "sample_rate": 12345,
+    "channels": 1
+  }
+}

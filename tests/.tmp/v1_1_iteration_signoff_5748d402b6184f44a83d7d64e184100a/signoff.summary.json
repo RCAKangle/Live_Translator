@@ -1,0 +1,49 @@
+{
+  "version_label": "stage10-step5-part10",
+  "generated_at_utc": "2026-02-25T17:15:46Z",
+  "manifest_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_signoff_5748d402b6184f44a83d7d64e184100a\\manifest.summary.json",
+  "handover_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_signoff_5748d402b6184f44a83d7d64e184100a\\handover.summary.json",
+  "owner_matrix_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_iteration_signoff_5748d402b6184f44a83d7d64e184100a\\matrix.summary.json",
+  "signoff_status": "pass",
+  "approval_scope": "v1.1_iteration_execution",
+  "manifest_status": "ready",
+  "handover_status": "ready",
+  "start_decision": "go",
+  "check_count": 5,
+  "passed_check_count": 5,
+  "blocked_check_count": 0,
+  "blocker_count": 0,
+  "blockers": [],
+  "checks": [
+    {
+      "check_id": "SIGNOFF_MANIFEST_READY",
+      "title": "迭代执行包 Manifest 就绪",
+      "status": "pass",
+      "evidence": "manifest_status=ready"
+    },
+    {
+      "check_id": "SIGNOFF_HANDOVER_READY",
+      "title": "迭代交接包就绪",
+      "status": "pass",
+      "evidence": "handover_status=ready"
+    },
+    {
+      "check_id": "SIGNOFF_EXECUTION_GO",
+      "title": "执行决策为 GO",
+      "status": "pass",
+      "evidence": "start_decision=go"
+    },
+    {
+      "check_id": "SIGNOFF_OWNER_MATRIX_READY",
+      "title": "负责人行动矩阵就绪",
+      "status": "pass",
+      "evidence": "matrix_status=ready"
+    },
+    {
+      "check_id": "SIGNOFF_NO_BLOCKED_ACTIONS",
+      "title": "无阻断行动项",
+      "status": "pass",
+      "evidence": "blocked_action_count=0"
+    }
+  ]
+}

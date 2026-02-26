@@ -1,0 +1,53 @@
+{
+  "version_label": "stage10-step5-part3",
+  "generated_at_utc": "2026-02-25T16:49:47Z",
+  "backlog_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_risk_register_7315ea514dc841cabdee42acbf04ebb1\\backlog.summary.json",
+  "milestone_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_1_risk_register_7315ea514dc841cabdee42acbf04ebb1\\milestone.summary.json",
+  "register_status": "ready",
+  "backlog_status": "ready",
+  "plan_status": "ready",
+  "total_risk_count": 4,
+  "high_risk_count": 2,
+  "mitigation_missing_count": 0,
+  "owner_missing_count": 0,
+  "blocker_count": 0,
+  "blockers": [],
+  "risk_items": [
+    {
+      "risk_id": "RISK_AUDIO_SOURCE_ROUTING_COMPLEXITY",
+      "title": "应用级音源路由复杂度导致跨设备行为不一致",
+      "level": "high",
+      "owner": "audio",
+      "status": "open",
+      "trigger": "不同声卡/驱动环境下路由策略差异",
+      "mitigation": "建立设备兼容矩阵与回退策略，优先覆盖主流 WASAPI 设备。"
+    },
+    {
+      "risk_id": "RISK_EXPORT_FORMAT_COMPATIBILITY",
+      "title": "SRT/JSON 导出在边界时间戳上出现兼容性问题",
+      "level": "medium",
+      "owner": "export",
+      "status": "open",
+      "trigger": "长会话或分片抖动导致时间戳精度偏差",
+      "mitigation": "统一时间戳归一化与导出 schema 校验，补充回归样本。"
+    },
+    {
+      "risk_id": "RISK_LOCAL_ASR_QUALITY_VARIANCE",
+      "title": "本地 ASR 在真实场景中的质量波动超出阈值",
+      "level": "high",
+      "owner": "asr_local",
+      "status": "open",
+      "trigger": "模型版本差异与硬件算力不足",
+      "mitigation": "引入质量基线评测脚本与模型推荐策略，提供降级提示。"
+    },
+    {
+      "risk_id": "RISK_REALTIME_REGRESSION",
+      "title": "新增功能引入实时链路回归",
+      "level": "medium",
+      "owner": "runtime",
+      "status": "open",
+      "trigger": "新增路径影响转录/翻译主循环时延",
+      "mitigation": "阶段性运行 real-chain 脚本并设置门禁阈值。"
+    }
+  ]
+}

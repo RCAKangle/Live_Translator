@@ -1,0 +1,9 @@
+{
+  "asr_provider": {
+    "kind": "openai_compatible",
+    "model": "gpt-4o-mini-transcribe",
+    "base_url": "https://api.openai.com/v1",
+    "timeout_seconds": 30,
+    "retry_attempts": -1
+  }
+}

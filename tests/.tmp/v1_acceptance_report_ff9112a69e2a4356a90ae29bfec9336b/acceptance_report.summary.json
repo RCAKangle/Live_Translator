@@ -1,0 +1,52 @@
+{
+  "version_label": "stage10-step3-part1",
+  "generated_at_utc": "2026-02-25T15:47:34Z",
+  "readiness_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\readiness.summary.json",
+  "clearance_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\clearance.summary.json",
+  "scenario_reports_dir": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\scenario_reports",
+  "scenario_metrics": [
+    {
+      "scenario": "live",
+      "report_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\scenario_reports\\live_report.json",
+      "sample_count": 5,
+      "exact_match_rate": 0.2,
+      "avg_char_f1": 0.949,
+      "avg_length_ratio": 0.95,
+      "below_threshold_rate": 0.0,
+      "quality_threshold": 0.75
+    },
+    {
+      "scenario": "video",
+      "report_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\scenario_reports\\video_report.json",
+      "sample_count": 5,
+      "exact_match_rate": 0.2,
+      "avg_char_f1": 0.9386,
+      "avg_length_ratio": 0.95,
+      "below_threshold_rate": 0.0,
+      "quality_threshold": 0.75
+    },
+    {
+      "scenario": "meeting",
+      "report_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_report_ff9112a69e2a4356a90ae29bfec9336b\\scenario_reports\\meeting_report.json",
+      "sample_count": 5,
+      "exact_match_rate": 0.2,
+      "avg_char_f1": 0.963,
+      "avg_length_ratio": 0.95,
+      "below_threshold_rate": 0.0,
+      "quality_threshold": 0.75
+    }
+  ],
+  "acceptance_status": "pass",
+  "step1_status": "pass",
+  "gate_status": "pass",
+  "coverage_ready_count": 9,
+  "coverage_total_count": 9,
+  "missing_evidence_count": 0,
+  "certificate_status": "pass",
+  "blocker_open_count": 0,
+  "issue_open_count": 0,
+  "average_char_f1": 0.9502,
+  "worst_char_f1": 0.9386,
+  "max_below_threshold_rate": 0.0,
+  "acceptance_blockers": []
+}

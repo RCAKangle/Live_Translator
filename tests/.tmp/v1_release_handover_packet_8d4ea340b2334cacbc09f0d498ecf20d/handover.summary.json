@@ -1,0 +1,22 @@
+{
+  "version_label": "stage10-step4-part4",
+  "generated_at_utc": "2026-02-25T16:30:32Z",
+  "stable_record_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\stable_record.summary.json",
+  "release_integrity_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\integrity.summary.json",
+  "release_index_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\release_index.summary.json",
+  "release_notes_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\release_notes.summary.json",
+  "handover_status": "pass",
+  "ready_for_distribution": true,
+  "record_status": "pass",
+  "manifest_status": "pass",
+  "index_status": "pass",
+  "release_ready": true,
+  "release_notes_ready": true,
+  "stable_release_path": "tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\stable",
+  "rollback_candidate_count": 1,
+  "rollback_primary_path": "tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\rollback",
+  "launch_command": "powershell -ExecutionPolicy Bypass -File \"D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\stable\\Start-LiveTranslator.ps1\" -NoBrowser",
+  "rollback_command": "powershell -ExecutionPolicy Bypass -File \"D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_release_handover_packet_8d4ea340b2334cacbc09f0d498ecf20d\\rollback\\Start-LiveTranslator.ps1\" -NoBrowser",
+  "blocker_count": 0,
+  "blockers": []
+}

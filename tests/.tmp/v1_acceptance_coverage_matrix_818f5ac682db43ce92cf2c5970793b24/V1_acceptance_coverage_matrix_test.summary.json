@@ -1,0 +1,124 @@
+{
+  "version_label": "stage10-step1-part2",
+  "generated_at_utc": "2026-02-25T13:29:50Z",
+  "markdown_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_coverage_matrix_818f5ac682db43ce92cf2c5970793b24\\V1_acceptance_coverage_matrix_test.md",
+  "total_item_count": 9,
+  "ready_item_count": 9,
+  "missing_evidence_count": 0,
+  "rows": [
+    {
+      "group": "core",
+      "item_id": "core_1",
+      "item": "System audio can be captured continuously.",
+      "auto_refs": [
+        "tests/backend/test_wasapi_loopback.py",
+        "tests/backend/test_audio_device_resilience.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage8_real_chain_verify.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "core",
+      "item_id": "core_2",
+      "item": "Original and translated texts are updated in real time.",
+      "auto_refs": [
+        "tests/integration/test_interface_session_export_workflow.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage8_step5.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "core",
+      "item_id": "core_3",
+      "item": "Pause/stop/restart flow is available and stable.",
+      "auto_refs": [
+        "tests/integration/test_interface_session_export_workflow.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step5_part4.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "core",
+      "item_id": "core_4",
+      "item": "Session can be exported to UTF-8 `.txt` with complete content.",
+      "auto_refs": [
+        "tests/integration/test_interface_session_export_workflow.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step5_part4.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "core",
+      "item_id": "core_5",
+      "item": "Live/video/meeting scenarios are readable and stable.",
+      "auto_refs": [
+        "tests/backend/test_scenario_validation_quality.py",
+        "tests/backend/test_runtime_stability_monitoring.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage8_step4.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "app_shape",
+      "item_id": "app_shape_1",
+      "item": "Users can launch the app directly after extracting the package.",
+      "auto_refs": [
+        "tests/integration/test_portable_app.py",
+        "tests/integration/test_desktop_shell.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step5_part5.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "app_shape",
+      "item_id": "app_shape_2",
+      "item": "In API mode, entering API key enables real-time transcription/translation.",
+      "auto_refs": [
+        "tests/backend/test_onboarding_quickstart_api.py",
+        "tests/integration/test_onboarding_quickstart_workflow.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step5_part2.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "app_shape",
+      "item_id": "app_shape_3",
+      "item": "In local mode, Ollama availability and model status are detectable.",
+      "auto_refs": [
+        "tests/backend/test_onboarding_quickstart_local.py",
+        "tests/backend/test_onboarding_status.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step3_part4.ps1"
+      ],
+      "status": "ready"
+    },
+    {
+      "group": "app_shape",
+      "item_id": "app_shape_4",
+      "item": "When Ollama/model is missing, clear guidance and error messages are shown.",
+      "auto_refs": [
+        "tests/backend/test_onboarding_quickstart_local.py",
+        "tests/backend/test_onboarding_ui_panel.py"
+      ],
+      "manual_refs": [
+        "dev_artifacts/manual_tests/stage9_step3_part4.ps1"
+      ],
+      "status": "ready"
+    }
+  ]
+}

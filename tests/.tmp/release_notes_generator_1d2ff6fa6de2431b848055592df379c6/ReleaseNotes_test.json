@@ -1,0 +1,19 @@
+{
+  "version": "v-stage9-step4-part1",
+  "release_date_utc": "2026-02-25T11:54:01Z",
+  "markdown_path": "tests\\.tmp\\release_notes_generator_1d2ff6fa6de2431b848055592df379c6\\ReleaseNotes_test.md",
+  "release_dir": "dev_artifacts\\releases\\LiveTranslator_windows_x64_vstage9_step4_part2_manual",
+  "release_manifest_found": false,
+  "package_notes_path": "dev_artifacts\\releases\\LiveTranslator_windows_x64_vstage9_step4_part2_manual\\RELEASE_NOTES.md",
+  "verification_report_count": 8,
+  "verification_reports": [
+    "dev_artifacts\\manual_tests\\results\\stage9_step4_part1\\stage9_step4_part1_report_20260225_114949.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step4_part1\\stage9_step4_part1_report_20260225_114735.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part5\\stage9_step3_part5_report_20260225_114415.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part5\\stage9_step3_part5_report_20260225_113143.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part4\\stage9_step3_part4_report_20260225_112955.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part4\\stage9_step3_part4_report_20260225_112908.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part3\\stage9_step3_part3_report_20260225_112608.json",
+    "dev_artifacts\\manual_tests\\results\\stage9_step3_part3\\stage9_step3_part3_report_20260225_112432.json"
+  ]
+}
