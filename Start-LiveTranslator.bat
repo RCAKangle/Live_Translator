@@ -14,7 +14,7 @@ if not defined UI_EXE if exist "LiveTranslator.exe" (
 )
 if not defined UI_EXE (
   echo [Live Translator] Desktop executable not found.
-  call :SHOW_ERROR "Desktop executable not found. Expected either apps\desktop_ui\src-tauri\target\release\app.exe or LiveTranslator.exe."
+  call :SHOW_ERROR "You are running from source. Please use Start-DevMode.bat instead of Start-LiveTranslator.bat to automatically install dependencies and launch."
   exit /b 1
 )
 echo [Live Translator] Using desktop executable: %UI_EXE%
