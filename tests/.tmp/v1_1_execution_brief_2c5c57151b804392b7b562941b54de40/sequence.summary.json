@@ -1,0 +1,1 @@
+{"sequence_status": "ready", "phases": [{"phase_id": "PHASE_1", "title": "a", "milestone_id": "M1", "item_count": 1, "depends_on": []}, {"phase_id": "PHASE_2", "title": "b", "milestone_id": "M2", "item_count": 1, "depends_on": ["PHASE_1"]}, {"phase_id": "PHASE_3", "title": "c", "milestone_id": "M3", "item_count": 1, "depends_on": ["PHASE_1"]}]}

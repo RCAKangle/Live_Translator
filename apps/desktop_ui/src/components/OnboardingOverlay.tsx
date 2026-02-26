@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useOnboarding } from '../api/useOnboarding';
-import { clearApiBaseUrlOverride, getApiBaseUrlOverride, setApiBaseUrlOverride } from '../api/config';
 import { Cloud, Cpu, ArrowRight, X } from 'lucide-react';
 
 interface Props {
@@ -13,8 +12,7 @@ export const OnboardingOverlay: React.FC<Props> = ({ isOpen, onClose }) => {
     const { status, error, setRuntimeMode, quickstartApi } = useOnboarding(1000);
     const [apiKey, setApiKey] = useState('');
     const [baseUrl, setBaseUrl] = useState('');
-    const [backendApiBaseUrl, setBackendApiBaseUrl] = useState(getApiBaseUrlOverride() ?? '');
-    const [backendApiBaseError, setBackendApiBaseError] = useState<string | null>(null);
+    const [apiConnectionError, setApiConnectionError] = useState<string | null>(null);
     const [isSubmitting, setIsSubmitting] = useState(false);
 
     const isFallback = !status && !!error;
@@ -26,17 +24,18 @@ export const OnboardingOverlay: React.FC<Props> = ({ isOpen, onClose }) => {
     }
 
     const localModeReady = status?.local_mode?.ready || false;
-    const showBackendApiConfig = Boolean(isOpen || isFallback);
 
     const handleSaveApi = async () => {
         setIsSubmitting(true);
+        setApiConnectionError(null);
         try {
             await quickstartApi(apiKey, baseUrl);
             // Optionally set runtime mode specifically if you want the API to force it
             await setRuntimeMode('api');
             if (onClose && !needsOnboarding) onClose();
         } catch (e) {
-            console.error(e);
+            console.error('[handleSaveApi] Error:', e);
+            setApiConnectionError(e instanceof Error ? e.message : String(e));
         } finally {
             setIsSubmitting(false);
         }
@@ -49,24 +48,6 @@ export const OnboardingOverlay: React.FC<Props> = ({ isOpen, onClose }) => {
         } catch (e) {
             console.error(e);
         }
-    };
-
-    const handleApplyBackendApiBase = () => {
-        try {
-            setBackendApiBaseError(null);
-            setApiBaseUrlOverride(backendApiBaseUrl);
-            window.location.reload();
-        } catch (e) {
-            const message = e instanceof Error ? e.message : String(e);
-            setBackendApiBaseError(message);
-        }
-    };
-
-    const handleResetBackendApiBase = () => {
-        clearApiBaseUrlOverride();
-        setBackendApiBaseUrl('');
-        setBackendApiBaseError(null);
-        window.location.reload();
     };
 
     return (
@@ -143,6 +124,11 @@ export const OnboardingOverlay: React.FC<Props> = ({ isOpen, onClose }) => {
                                             className="w-full bg-black/40 border border-white/10 hover:border-white/30 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 outline-none transition-all shadow-inner"
                                         />
                                     </div>
+                                    {apiConnectionError && (
+                                        <div className="text-xs text-red-300 bg-red-500/20 border border-red-500/30 rounded-lg px-3 py-2 leading-relaxed">
+                                            {apiConnectionError}
+                                        </div>
+                                    )}
                                     <button
                                         onClick={handleSaveApi}
                                         disabled={isSubmitting || !apiKey.trim()}
@@ -195,43 +181,6 @@ export const OnboardingOverlay: React.FC<Props> = ({ isOpen, onClose }) => {
                             </div>
                         </motion.div>
                     </div>
-
-                    {showBackendApiConfig && (
-                        <div className="w-full rounded-2xl border border-white/10 bg-black/30 p-4 space-y-3">
-                            <div>
-                                <h3 className="text-sm font-semibold text-white">Desktop Backend API URL</h3>
-                                <p className="text-xs text-gray-400 mt-1">
-                                    Optional override for desktop connection endpoint. Example: http://127.0.0.1:18080/api
-                                </p>
-                            </div>
-                            <div className="flex flex-col md:flex-row gap-2">
-                                <input
-                                    type="text"
-                                    value={backendApiBaseUrl}
-                                    onChange={(e) => setBackendApiBaseUrl(e.target.value)}
-                                    placeholder="Leave empty to use default"
-                                    className="flex-1 bg-black/40 border border-white/10 hover:border-white/30 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 outline-none transition-all"
-                                />
-                                <button
-                                    onClick={handleApplyBackendApiBase}
-                                    className="px-4 py-3 bg-brand-600 hover:bg-brand-500 text-white rounded-xl text-sm font-semibold transition-colors"
-                                >
-                                    Apply
-                                </button>
-                                <button
-                                    onClick={handleResetBackendApiBase}
-                                    className="px-4 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl text-sm font-semibold transition-colors"
-                                >
-                                    Reset
-                                </button>
-                            </div>
-                            {backendApiBaseError && (
-                                <div className="text-xs text-red-300 bg-red-500/20 border border-red-500/30 rounded-lg px-3 py-2">
-                                    {backendApiBaseError}
-                                </div>
-                            )}
-                        </div>
-                    )}
 
                     <div className="text-gray-500 text-sm mt-4">
                         You can always change these settings later from the drawer menu.

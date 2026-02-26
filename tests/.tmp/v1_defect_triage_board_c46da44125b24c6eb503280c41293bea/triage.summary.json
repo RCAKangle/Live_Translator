@@ -1,0 +1,17 @@
+{
+  "version_label": "stage10-step2-part1",
+  "generated_at_utc": "2026-02-26T20:36:46Z",
+  "readiness_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_defect_triage_board_c46da44125b24c6eb503280c41293bea\\readiness.summary.json",
+  "manifest_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_defect_triage_board_c46da44125b24c6eb503280c41293bea\\manifest.summary.json",
+  "triage_status": "pass",
+  "issue_total_count": 0,
+  "issue_open_count": 0,
+  "blocker_open_count": 0,
+  "severity_counts": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "issues": []
+}

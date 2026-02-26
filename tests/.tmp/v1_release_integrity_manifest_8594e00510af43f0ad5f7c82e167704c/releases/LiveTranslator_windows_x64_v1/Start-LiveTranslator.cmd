@@ -1,0 +1,1 @@
+LiveTranslator_windows_x64_v1:Start-LiveTranslator.cmd

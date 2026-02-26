@@ -60,9 +60,30 @@ export function useOnboarding(pollIntervalMs: number = 2000) {
         if (baseUrl && baseUrl.trim()) {
             url += `&base_url=${encodeURIComponent(baseUrl.trim())}`;
         }
-        const response = await fetch(url, { method: 'POST' });
-        if (!response.ok) throw new Error('Failed to quickstart API');
-        await fetchStatus();
+        try {
+            const response = await fetch(url, { method: 'POST' });
+            if (!response.ok) {
+                let errMessage = 'Failed to connect via API';
+                try {
+                    const errData = await response.json();
+                    if (errData?.error?.message) {
+                        errMessage = errData.error.message;
+                    } else if (errData?.detail) {
+                        errMessage = errData.detail;
+                    }
+                } catch {
+                    // Ignore JSON parsing errors
+                }
+                throw new Error(errMessage);
+            }
+            await fetchStatus();
+        } catch (err) {
+            console.error('[quickstartApi] Fetch failed:', err);
+            if (err instanceof TypeError && err.message.includes('fetch')) {
+                throw new Error('Connection refused. The local backend server is not running or still starting up.');
+            }
+            throw err;
+        }
     };
 
     return { status, error, refresh: fetchStatus, setRuntimeMode, quickstartApi };

@@ -1,0 +1,17 @@
+{
+  "version_label": "stage10-step3-part3",
+  "generated_at_utc": "2026-02-26T20:36:47Z",
+  "acceptance_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_signoff_decision_c2b2eb3caa1144cb895371053aa389b6\\acceptance.summary.json",
+  "review_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_signoff_decision_c2b2eb3caa1144cb895371053aa389b6\\review.summary.json",
+  "clearance_summary_path": "D:\\Kangle\\Live_translator\\tests\\.tmp\\v1_acceptance_signoff_decision_c2b2eb3caa1144cb895371053aa389b6\\clearance.summary.json",
+  "signoff_status": "pass",
+  "release_ready": true,
+  "acceptance_status": "pass",
+  "review_status": "pass",
+  "signoff_recommended": true,
+  "certificate_status": "pass",
+  "blocker_open_count": 0,
+  "issue_open_count": 0,
+  "blocker_count": 0,
+  "blockers": []
+}
